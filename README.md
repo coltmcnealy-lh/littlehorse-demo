@@ -56,6 +56,17 @@ In that interactive console, paste some records like the following:
 {"email": "obi-wan@jedi.temple", "item": "lightsaber"}
 ```
 
+### Execute User Tasks
+
+If you open the Pony ID Console at `http://localhost:3000` you can log in as follows:
+
+* User: `my-admin-user`
+* Password: `1234`
+
+You'll see a single `UserTaskDef`. If you run a workflow for email `dave@ramsey.com` you'll see that there is an approval step (this is because Dave Ramsey never borrows money, so he has a low credit score!). You might also find that `WfRun` as stuck in `RUNNING` in the dashboard.
+
+Execute the `UserTaskRun` by first assigning it to yourself (the admin view is a little tricky!) then you can see the `WfRun` move to the shipping phase on the dashboard (`http://localhost:8080`).
+
 ### Cleanup
 
 ```
