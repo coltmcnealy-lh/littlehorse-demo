@@ -20,21 +20,18 @@ First, let's set up the system. This will:
 
 ### Run the Code
 
-First, let's start up some Task Workers to simulate pre-existing microservices in your environment:
+Let's run our application (we use the [LittleHorse Quarkus Extension](https://github.com/littlehorse-enterprises/lh-quarkus) to make our lives easier here). This will:
 
-```
-cd workers
-./gradlew quarkusDev
-```
-
-Next, take a look at the dashboard on `http://localhost:8080` and click on `TaskDef`s. You should see a few `TaskDef`s available!
-
-Now, let's create our `WfSpec` so that we can run it. This will also create an additional `TaskDef` called `ship-item`.
+* Register a few Task Workers and create `TaskDef`s with the LittleHorse Server.
+* Registera `WfSpec` in the LH Server.
 
 ```
 cd workflow
 ./gradlew quarkusDev
 ```
+
+Next, take a look at the dashboard on `http://localhost:8080` and explore the `WfSpec` and `TaskDef`s.
+
 
 ### Run the `WfRun`
 
